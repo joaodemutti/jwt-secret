@@ -1,0 +1,47 @@
+# --- PyInstaller ---
+build/
+dist/
+*.manifest
+# .spec files are kept intentionally (they describe the build)
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+pip-log.txt
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Testing / coverage ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS junk ---
+Thumbs.db
+desktop.ini
+ehthumbs.db
+.DS_Store
+
+# --- Secrets / local config ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
