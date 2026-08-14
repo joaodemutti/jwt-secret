@@ -5,7 +5,7 @@ A small Python desktop app that automatically generates a secure JWT secret when
 ## What it does
 
 - Generates a cryptographically secure JWT secret using Python's built-in `secrets` module.
-- Formats it as `JWT_SECRET=<generated_secret>` and copies it to the clipboard immediately on startup.
+- Copies the generated secret to the clipboard immediately on startup.
 - Shows a status message confirming the copy was successful.
 - If the clipboard copy fails, displays the secret in a read-only text box so you can copy it manually.
 
